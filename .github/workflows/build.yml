@@ -14,7 +14,7 @@ jobs:
         with:
           gradle-version: '8.7'
       - name: Unzip
-        run: unzip -o noor-final-101.zip
+        run: unzip -o noor-final-102.zip
       - name: Build Release
         working-directory: noor-alsunna-apk
         run: gradle assembleRelease --no-daemon
